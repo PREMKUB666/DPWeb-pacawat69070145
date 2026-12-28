@@ -1,0 +1,4 @@
+body{margin:0}
+table{border-collapse:collapse;width:100%;height:100vh}
+td{width:50%;border:1px solid;padding:3%;background:#a9e0da;font:5vw Georgia}
+td+td{background:#ffb494}

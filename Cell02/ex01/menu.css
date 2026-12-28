@@ -1,0 +1,4 @@
+body{background:#f6ebd7;color:#16384b;font:20px system-ui}
+nav{margin:14vh auto;width:min(90%,360px)}small{letter-spacing:.16em}
+summary{cursor:pointer;background:#16384b;color:white;padding:18px}
+ul{list-style:none;margin:0;padding:0;background:white}li{padding:14px;border-bottom:1px solid #ddd}li:hover{background:#ffc069}

@@ -1,0 +1,4 @@
+body{text-align:center;background:#e7efec;color:#153639;font:16px system-ui}
+table{margin:auto;background:white;width:min(94%,330px);border-spacing:0;box-shadow:0 14px 36px #14343025;border-radius:22px;overflow:hidden}
+td{padding:16px}img{width:150px;border-radius:50%}a{color:#116258}h2{margin:0 0 10px}
+tr:last-child td{padding:0}.contact{display:block;background:#153639;color:white;padding:16px;text-decoration:none}
