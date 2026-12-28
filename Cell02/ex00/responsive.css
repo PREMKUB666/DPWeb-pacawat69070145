@@ -1,0 +1,4 @@
+body { margin: 0; }
+table { width: 100%; height: 100vh; border-collapse: collapse; table-layout: fixed; }
+td { border: 1px solid #555; overflow-wrap: anywhere; background: #c2c77e; }
+td + td { background: #f8c4ac; }

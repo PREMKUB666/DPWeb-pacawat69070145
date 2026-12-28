@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #eff4fa;
+    color: #142b49;
+    font-family: system-ui;
+}
+button, input[type="submit"] {
+    cursor: pointer;
+    background: #203c74;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 13px 24px;
+    font: bold 1rem system-ui;
+}
+button:hover, input[type="submit"]:hover { background: #3158a4; }
+form { display: grid; grid-template-columns: 1fr auto 1fr; gap: 12px; width: min(80%, 380px); padding: 5%; border-radius: 20px; background: white; }
+h1, input[type="submit"] { grid-column: 1 / -1; }
+h1 { margin: 0 0 12px; }
+input, select { min-width: 0; padding: 10px; font-size: 18px; border: 1px solid #bdcbe1; border-radius: 8px; }

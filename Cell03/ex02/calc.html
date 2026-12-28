@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calc.css">
+    <script defer src="calc.js"></script>
+</head>
+<body>
+    <form>
+        <h1>Calculator</h1>
+        <input type="text" id="left" aria-label="Left operand" inputmode="numeric">
+        <select aria-label="Operator">
+            <option>+</option>
+            <option>-</option>
+            <option>*</option>
+            <option>/</option>
+            <option>%</option>
+        </select>
+        <input type="text" id="right" aria-label="Right operand" inputmode="numeric">
+        <input type="submit" value="Try me!">
+    </form>
+</body>
+</html>

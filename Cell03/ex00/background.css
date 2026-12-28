@@ -1,0 +1,19 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #eff4fa;
+    color: #142b49;
+    font-family: system-ui;
+}
+button, input[type="submit"] {
+    cursor: pointer;
+    background: #203c74;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 13px 24px;
+    font: bold 1rem system-ui;
+}
+button:hover, input[type="submit"]:hover { background: #3158a4; }
